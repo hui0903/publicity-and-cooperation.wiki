@@ -1,9 +1,7 @@
-中文社区的宣传与合作
+# 中文社区的宣传与合作
 
 合作方
 
-# DBAplus社群
-  联系人：Sunnie
-  Wechat:sweetly-325
-
-# 
+DBAplus社群
+联系人：Sunnie
+Wechat:sweetly-325
